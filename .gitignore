@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# 训练与推理输出、下载的权重（体积大）
+runs/
+*.pt
+*.onnx
+*.engine
+
+# 本地数据集内容（保留目录结构可用 .gitkeep）
+datasets/custom/images/
+datasets/custom/labels/
+
+# IDE
+.idea/
+.vscode/
+
+.DS_Store
+Thumbs.db

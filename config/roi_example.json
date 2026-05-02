@@ -1,0 +1,15 @@
+{
+  "image_size_hint": [1280, 720],
+  "illegal_zones": [
+    [[100, 400], [1180, 400], [1180, 700], [100, 700]]
+  ],
+  "legal_parking_zones": [
+    [[50, 200], [400, 200], [400, 380], [50, 380]]
+  ],
+  "stationary": {
+    "window_frames": 15,
+    "max_center_displacement_px": 12,
+    "min_stationary_frames": 10
+  },
+  "说明": "请按你的机位分辨率修改多边形顶点。绿色半透明=合法停车区，红色=禁停/路边违停关注区。视频加 --video-stationary 时，仅在红区内连续静止足够帧才标 illegal；红区内移动为 transit（驶过）。"
+}

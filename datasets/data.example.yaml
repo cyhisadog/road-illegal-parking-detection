@@ -1,0 +1,9 @@
+# 复制为 data.yaml 并修改 path/names。YOLOv8/YOLO11 通用。
+path: /content/dataset  # 数据集根目录（Colab 上改为你的路径）
+train: images/train
+val: images/val
+
+names:
+  0: vehicle_legal
+  1: vehicle_illegal
+# 若只做「车」检测 + ROI 规则判违停，可仅保留 0: vehicle，违停由 roi_rules 几何判定
